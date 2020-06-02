@@ -91,9 +91,13 @@ irregular plural octopus octopodes
 ## Magic Variables
 
 "Magic" variables are pre-defined variables that are handled by Gambot or one
-of her modules.
+of her modules. Module-specific variables are described in each module's documentation.
 
-By default, the magic variables are:
+Gambot's core modules also come with several useful magic variables.
+
+### People Variables
+
+People variables are used to refer to other chat users in a response.
 
 | Variable | Value |
 |---|---|
@@ -101,8 +105,21 @@ By default, the magic variables are:
 | `$who` | The name of the person whose message triggered the response. |
 | `$to` | The intended recipient of the message. Either the first person tagged or whatever comes before a `:` at the start of the message (e.g. "the concept of time: get rated"). If none exists, will fall back to `$someone`. |
 
-Some modules define their own magic variables.  Those are described in each
-module's section.
+### Pronoun Variables
+
+The counterpart to people variables are the pronoun variables.  When you refer to someone in a response using a variable and want to refer to them again using a pronoun, it is recommended that you use these variables.
+
+Chat users can change which pronouns Gambot uses to refer to them by setting their [pronoun preferences](Pronoun-Preferences).
+
+To use pronoun variables, you have multiple options depending on the part of speech you wish to use.
+
+| Part of Speech | Variables |
+|--|--|
+| subjective | `$subjective`, `$they`, `$shehe`, `$heshe`, `$she`, `$he`, `$it` |
+| objective | `$objective`, `$them`, `$herhim`, `$himher`, `$her`, `$him` |
+| determiner | `$determiner`, `$their`, `$herhis`, `$hisher`, `$his`, `$her`, `$its` |
+| possessive | `$possessive`, `$theirs`, `$hershis`, `$hishers`, `$hers` |
+| reflexive | `$reflexive`, `$themself`, `$herhimself`, `$himherself`, `$herselfhimself`, `$himselfherself`, `$herself`, `$himself`, `$itself` |
 
 ## Listing Variable Values
 

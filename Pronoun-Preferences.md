@@ -1,4 +1,4 @@
-Gambot is able to refer to other chat users in factoids and other replies using the variables `$to`, `$who`, and `$someone`.  Sometimes, you might wish to refer to these people in the same factoid using a pronoun, but since you don't know who Gambot will select you don't know what pronoun to use.
+Gambot is able to refer to other chat users in factoids and other responses using the variables `$to`, `$who`, and `$someone`.  You might wish to refer to these people in the same response using a [pronoun variable](https://github.com/malorisdead/Gambot2/wiki/Variables#pronoun-variables), but since you don't know who Gambot will select you don't know what pronoun to use.
 
 Luckily, Gambot can remember users' personal pronoun preferences and substitute them correctly for you.
 

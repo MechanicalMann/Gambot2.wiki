@@ -16,3 +16,11 @@ Gambot is designed to be modular (though it's not _quite_ there yet) so other
 features should be relatively easy to add.
 
 Gambot is written in C# and designed to run anywhere .NET Core can be installed.
+
+## Interacting with Gambot
+
+Gambot will now listen to messages in your chat channels, and respond when she
+hears various trigger phrases.  Certain trigger phrases are commands, which
+change Gambot's configuration or data.  Gambot will only respond to commands
+when addressed directly, by tagging her (`@gambot`), or beginning your message
+with `gambot,` or `gambot:`, or by DMing her.

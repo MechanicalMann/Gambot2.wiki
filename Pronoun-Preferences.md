@@ -4,7 +4,18 @@ Luckily, Gambot can remember users' personal pronoun preferences and substitute 
 
 ## Setting Your Pronoun Preference
 
-By default, Gambot will use "they/them" to refer to everyone she doesn't know pronouns for.  You can change what pronouns Gambot uses to refer to you by using the command `I go by X`, where X is the identifier of a class of English pronouns.
+By default, Gambot will use "they/them" to refer to everyone she doesn't know pronouns for.  You can change what pronouns Gambot uses to refer to you by using the command `I go by X`, where X is the identifier of a class of English pronouns (see below).
+
+You can select any number of pronouns as your preference.  If you select more than one, Gambot will randomly choose from your preferred pronouns whenever you're tagged in a response.
+
+## Removing a Pronoun Preference
+
+If you no longer want Gambot to use a certain pronoun to refer to you, you can remove that pronoun preference with the command `I don't go by X`, where X is the identifier of the pronoun you don't want to be called by.  You can also use `I no longer go by X` and `I do not go by X` if you prefer.
+
+```
+Alice: Gambot, I no longer go by she.
+Gambot: Ok, Alice.
+```
 
 ## Default Pronouns
 
@@ -35,4 +46,13 @@ By default, Gambot knows the following pronouns:
 
 ## Teaching Gambot New Pronouns
 
-**Coming Soon**
+You can teach Gambot new pronoun sets using the command `add pronoun X: Y`, where X is the identifier of the pronoun (what people will use when they say "I go by..."), and Y is a list of the pronouns in the following order: _subjective, objective, determiner, possessive, reflexive_.  For examples, see the table above; they are in the correct order.  The pronouns in the list may be separated by commas, spaces, or forward slashes (`/`).
+
+To add a new pronoun, the identifier must be unique.  You cannot overwrite an existing set of pronouns.
+
+```
+Alice: Gambot, add pronoun se: se, sim, ser, sers, serself
+Gambot: Ok, Alice.
+Carol: @gambot, I go by se
+Gambot: Ok, Carol.
+```

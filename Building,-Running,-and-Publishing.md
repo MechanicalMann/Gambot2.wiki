@@ -1,4 +1,8 @@
-To run Gambot, you will need a machine with the .NET Core runtime version 2.1 or higher installed.
+To run Gambot, you will need a machine with the .NET Core runtime version 8 or higher installed.  To build and develop Gambot, you'll need the .NET SDK version 8 or higher installed.  If you have the .NET command-line tools installed already, you can find out which runtimes and SDKs you have on your machine by running:
+
+```bash
+dotnet --info
+```
 
 ## Building and Running Locally
 
